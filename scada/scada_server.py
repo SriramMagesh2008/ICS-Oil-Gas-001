@@ -14,6 +14,7 @@ Educational simulation only.
 import json
 import time
 from datetime import datetime, timezone
+from scada.historian import record_telemetry
 
 from controllers.rtu_simulator import (
     RTUS,
@@ -56,6 +57,9 @@ def acquire_telemetry():
         )
 
         telemetry_batch.append(telemetry)
+
+    # Store acquired measurements in HIST-001.
+    record_telemetry(telemetry_batch)
 
     return telemetry_batch
 
