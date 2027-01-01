@@ -14,7 +14,7 @@ The project aims to reproduce the major engineering concepts found in industrial
 
 The system will be developed incrementally, with each component designed and implemented after understanding its real-world industrial purpose.
 
-This is not simply a dashboard or a collection of independent Python scripts. It is intended to be a modular representation of an interconnected industrial environment.
+This is a modular representation of an interconnected industrial environment.
 
 ### Primary Objectives
 
@@ -22,7 +22,7 @@ This is not simply a dashboard or a collection of independent Python scripts. It
 - Simulate production wellsites and industrial process equipment.
 - Understand field instrumentation and industrial measurement systems.
 - Implement PLC and RTU concepts.
-- Develop an industrial communication environment.
+- Develop an industrial communication environment (networking).
 - Build supervisory monitoring through SCADA and HMI.
 - Implement process alarms, events, and historical data collection.
 - Design an OT network architecture.
@@ -558,16 +558,4 @@ The objective is to understand how an interconnected Oil & Gas Industrial Contro
 
 ---
 
-## Project Status
 
-**Current Stage:** Repository Foundation
-
-**Environment:** Educational Oil & Gas Field Simulation
-
-**Field Configuration:** Three Production Wellsites
-
-**Development Approach:** Learn → Design → Implement → Test → Document
-
----
-
-*Oilfield 001 — Understanding Industrial Systems Through Engineering.*
