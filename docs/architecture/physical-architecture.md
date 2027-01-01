@@ -597,22 +597,4 @@ The project will progress from a physical process model into a working simulated
 
 ---
 
-## 17. Technical References
 
-The following public references provide general engineering context. They are not proprietary operator drawings.
-
-1. ABB — Oil and Gas Production Handbook, Facilities and Processes  
-   https://new.abb.com/oil-and-gas/production-book/facilities-processes
-
-2. AAPG — Surface Production Equipment  
-   https://wiki.aapg.org/Surface_production_equipment
-
-3. ABB — Oil and Gas Production Handbook, Manifolds and Gathering  
-   https://library.e.abb.com/public/34d5b70e18f7d6c8c1257be500438ac3/Oil%20and%20gas%20production%20handbook%20ed3x0_web.pdf
-
----
-
-**End of Document**
-
-**Oilfield 001 — Complete Onshore Oil & Gas Field ICS**  
-*An independent educational OT and industrial cybersecurity simulation.*
