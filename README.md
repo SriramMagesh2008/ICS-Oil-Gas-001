@@ -1,8 +1,8 @@
 
-# OILFIELD 001
+# OILFIELD 001 - PROJECT
 ## Complete Oil & Gas Field Industrial Control System (ICS)
 
-**An educational engineering project focused on Oil & Gas production operations, industrial automation, supervisory control, industrial networking, and Operational Technology (OT) cybersecurity.**
+**A project focused on Oil & Gas production operations, industrial automation, supervisory control, industrial networking, and Operational Technology (OT) cybersecurity.**
 
 ---
 
