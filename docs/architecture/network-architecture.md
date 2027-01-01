@@ -1,7 +1,6 @@
 
 # Oilfield 001 — Network Architecture
 
-**Document ID:** OF001-ARC-003  
 **Project:** Oilfield 001 — Complete Onshore Oil & Gas Field ICS  
 **Document Type:** Industrial Network Architecture Specification  
 **Status:** Initial Design  
